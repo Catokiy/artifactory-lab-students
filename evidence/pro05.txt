@@ -1,0 +1,26 @@
+PASSWORD LINE
+PASSWORD="${ART_PASSWORD:?Set ART_PASSWORD}"
+
+PUBLISH WITH ENV
+Опубликовано: myapp-local/myapp/1.2.0/myapp-1.2.0.tar.gz
+
+PUBLISH WITHOUT ENV
+Exit code: 1
+
+CURL -N VIA LOCAL NETRC
+[
+    {
+        "key": "example-repo-local",
+        "description": "Example artifactory repository",
+        "type": "LOCAL",
+        "url": "http://localhost:8081/artifactory/example-repo-local",
+        "packageType": "Generic"
+    },
+    {
+        "key": "myapp-local",
+        "description": "",
+        "type": "LOCAL",
+        "url": "http://localhost:8081/artifactory/myapp-local",
+        "packageType": "Generic"
+    }
+]

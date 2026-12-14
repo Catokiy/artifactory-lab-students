@@ -5,3 +5,4 @@ deploy/
 .venv-ui/
 __pycache__/
 *.pyc
+.local-home/

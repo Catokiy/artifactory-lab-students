@@ -1,0 +1,5 @@
+SUCCESSFUL PUBLISH
+Опубликовано: myapp-local/myapp/1.1.0/myapp-1.1.0.tar.gz
+
+WRONG PASSWORD
+Exit code: 1

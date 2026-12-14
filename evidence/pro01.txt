@@ -1,0 +1,20 @@
+VERSIONS BEFORE CLEANUP
+    "uri" : "/1.0.0",
+    "uri" : "/1.0.1",
+    "uri" : "/1.0.1-checked",
+    "uri" : "/1.0.2",
+    "uri" : "/1.0.3",
+    "uri" : "/1.0.4",
+  "uri" : "http://localhost:8081/artifactory/api/storage/myapp-local/myapp"
+
+CLEANUP
+Найдено версий: 6, оставляем последние 2
+Удалено: 1.0.0
+Удалено: 1.0.1
+Удалено: 1.0.1-checked
+Удалено: 1.0.2
+
+VERSIONS AFTER CLEANUP
+    "uri" : "/1.0.3",
+    "uri" : "/1.0.4",
+  "uri" : "http://localhost:8081/artifactory/api/storage/myapp-local/myapp"

@@ -1,0 +1,3 @@
+Developer upload: HTTP 201
+Developer delete: HTTP 403
+Admin cleanup: HTTP 204

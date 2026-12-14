@@ -1,0 +1,5 @@
+Домашнее задание 2, задания pro01–pro10:
+https://github.com/Catokiy/artifactory-lab-students
+
+Результаты и ответы на вопросы:
+https://github.com/Catokiy/artifactory-lab-students/blob/main/SOLUTION_PRO.md
