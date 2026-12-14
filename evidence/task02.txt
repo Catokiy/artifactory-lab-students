@@ -1,0 +1,84 @@
+$ curl -i http://localhost:8082/router/api/v1/system/health
+HTTP/1.1 200 OK
+Content-Length: 1422
+Content-Type: application/json; charset=utf-8
+Date: Mon, 14 Dec 2026 19:24:21 GMT
+X-Jfrog-Node-Id: 9e8150a8476a
+X-Jfrog-Service-Id: jfrou@01m9v05p3t5a7f5qpat997af4h
+
+{
+	"router": {
+		"node_id": "9e8150a8476a",
+		"state": "HEALTHY",
+		"message": "OK",
+		"required_service_types": [
+			"jfrt",
+			"jfac",
+			"jfmd",
+			"jffe",
+			"jfob",
+			"jfcfg",
+			"jfevt",
+			"jftpl",
+			"jfbus"
+		]
+	},
+	"services": [
+		{
+			"service_id": "jfac@01m9v05s3mmrt10wyp3j57187q",
+			"node_id": "9e8150a8476a",
+			"state": "HEALTHY",
+			"message": "OK"
+		},
+		{
+			"service_id": "jfbus@01m9v05b2ven5710c0qje7030f",
+			"node_id": "9e8150a8476a",
+			"state": "HEALTHY",
+			"message": "OK"
+		},
+		{
+			"service_id": "jfcfg@01m9v05s3mmrt10wyp3j57187q",
+			"node_id": "9e8150a8476a",
+			"state": "HEALTHY",
+			"message": "OK"
+		},
+		{
+			"service_id": "jfevt@01m9v05s3mmrt10wyp3j57187q",
+			"node_id": "9e8150a8476a",
+			"state": "HEALTHY",
+			"message": "OK"
+		},
+		{
+			"service_id": "jffe@01m9v05s3mmrt10wyp3j57187q",
+			"node_id": "9e8150a8476a",
+			"state": "HEALTHY",
+			"message": "OK"
+		},
+		{
+			"service_id": "jfmd@01m9v05pmd7mskn2bw9z92q9a0",
+			"node_id": "9e8150a8476a",
+			"state": "HEALTHY",
+			"message": "OK"
+		},
+		{
+			"service_id": "jfob@01m9v05b2ven5710c0qje7030f",
+			"node_id": "9e8150a8476a",
+			"state": "HEALTHY",
+			"message": "OK"
+		},
+		{
+			"service_id": "jfrt@01m9v05xjdhr7b172rfhk606m6",
+			"node_id": "9e8150a8476a",
+			"state": "HEALTHY",
+			"message": "OK"
+		},
+		{
+			"service_id": "jftpl@0000",
+			"node_id": "9e8150a8476a",
+			"state": "HEALTHY",
+			"message": "OK"
+		}
+	]
+}
+$ curl -o /dev/null -w "%{http_code}" http://localhost:8082/ui/
+200

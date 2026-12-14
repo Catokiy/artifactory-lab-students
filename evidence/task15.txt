@@ -1,0 +1,69 @@
+QUERY 1: items.find({"repo": "myapp-local", "name": {"$match": "myapp*"}})
+{
+    "results": [
+        {
+            "repo": "myapp-local",
+            "path": "myapp/1.0.0",
+            "name": "myapp-1.0.0.tar.gz",
+            "type": "file",
+            "size": 206,
+            "created": "2026-12-14T19:37:20.194Z",
+            "created_by": "admin",
+            "modified": "2026-12-14T19:37:20.194Z",
+            "modified_by": "admin",
+            "updated": "2026-12-14T19:37:20.253Z"
+        },
+        {
+            "repo": "myapp-local",
+            "path": "myapp/1.0.1",
+            "name": "myapp-1.0.1.tar.gz",
+            "type": "file",
+            "size": 217,
+            "created": "2026-12-14T19:39:07.660Z",
+            "created_by": "admin",
+            "modified": "2026-12-14T19:39:07.660Z",
+            "modified_by": "admin",
+            "updated": "2026-12-14T19:39:07.677Z"
+        },
+        {
+            "repo": "myapp-local",
+            "path": "myapp/1.0.1-checked",
+            "name": "myapp-1.0.1.tar.gz",
+            "type": "file",
+            "size": 217,
+            "created": "2026-12-14T19:40:07.699Z",
+            "created_by": "admin",
+            "modified": "2026-12-14T19:40:21.411Z",
+            "modified_by": "admin",
+            "updated": "2026-12-14T19:40:21.447Z"
+        }
+    ],
+    "range": {
+        "start_pos": 0,
+        "end_pos": 3,
+        "total": 3
+    }
+}
+
+QUERY 2: items.find({"repo": "myapp-local", "path": {"$match": "myapp/1.0.0*"}})
+{
+    "results": [
+        {
+            "repo": "myapp-local",
+            "path": "myapp/1.0.0",
+            "name": "myapp-1.0.0.tar.gz",
+            "type": "file",
+            "size": 206,
+            "created": "2026-12-14T19:37:20.194Z",
+            "created_by": "admin",
+            "modified": "2026-12-14T19:37:20.194Z",
+            "modified_by": "admin",
+            "updated": "2026-12-14T19:37:20.253Z"
+        }
+    ],
+    "range": {
+        "start_pos": 0,
+        "end_pos": 1,
+        "total": 1
+    }
+}

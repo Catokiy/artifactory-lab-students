@@ -2,3 +2,6 @@
 myapp/
 deploy/
 *.tar.gz
+.venv-ui/
+__pycache__/
+*.pyc

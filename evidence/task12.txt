@@ -1,0 +1,43 @@
+FILE INFO
+{
+    "repo": "myapp-local",
+    "path": "/myapp/1.0.0/myapp-1.0.0.tar.gz",
+    "created": "2026-12-14T19:37:20.194Z",
+    "createdBy": "admin",
+    "lastModified": "2026-12-14T19:37:20.194Z",
+    "modifiedBy": "admin",
+    "lastUpdated": "2026-12-14T19:37:20.253Z",
+    "downloadUri": "http://localhost:8081/artifactory/myapp-local/myapp/1.0.0/myapp-1.0.0.tar.gz",
+    "mimeType": "application/x-gzip",
+    "size": "206",
+    "checksums": {
+        "sha1": "350a3f70d4a3e6a90a66e00cafd47e1879fb046e",
+        "md5": "aefa879dbca57c8d6c77455fde0f889b",
+        "sha256": "55619aa1a03461f8d94ba6f07fd427ff061f64c838ff5f42a4a5a69775e8c1b0"
+    },
+    "originalChecksums": {
+        "sha256": "55619aa1a03461f8d94ba6f07fd427ff061f64c838ff5f42a4a5a69775e8c1b0"
+    },
+    "uri": "http://localhost:8081/artifactory/api/storage/myapp-local/myapp/1.0.0/myapp-1.0.0.tar.gz"
+}
+FOLDER INFO
+{
+    "repo": "myapp-local",
+    "path": "/myapp",
+    "created": "2026-12-14T19:37:20.234Z",
+    "createdBy": "admin",
+    "lastModified": "2026-12-14T19:37:20.234Z",
+    "modifiedBy": "admin",
+    "lastUpdated": "2026-12-14T19:37:20.234Z",
+    "children": [
+        {
+            "uri": "/1.0.0",
+            "folder": true
+        },
+        {
+            "uri": "/1.0.1",
+            "folder": true
+        }
+    ],
+    "uri": "http://localhost:8081/artifactory/api/storage/myapp-local/myapp"
+}
